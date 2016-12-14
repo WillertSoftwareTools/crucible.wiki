@@ -6,8 +6,7 @@ What does this template consist of?
 - page numbers
 - proper header, footer
 
-![images/report-generated-titlepage.png](images/report-generated-titlepage.png)
-![[images/report-generated-titlepage.png]](images/report-generated-titlepage.png)
+[[images/report-generated-titlepage.png]]
 
 [[images/report-generated-toc.png]]
 
