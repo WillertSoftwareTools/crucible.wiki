@@ -1,12 +1,10 @@
-# Development
-
-## Overview
+# Overview
 The repository consists of 2 Fisheye/Crucible plugins.
 * `extended-api` provides extra REST API routes that are not exposed by vanilla FeCru. The plugin is present because 
 the report plugin was originally planned as stand alone java app querying the REST API. It might be useful for someone.
 * `report-plugin` generating reports.
 
-## Structure
+# Structure
 | Resource                                    | Description |
 |:--------------------------------------------|--------------------|
 |`├── LICENSE.md`                             |                    |
@@ -52,8 +50,8 @@ the report plugin was originally planned as stand alone java app querying the RE
 |`        ├── reportplugin-1.0-SNAPSHOT.jar`  |                    |
 |`        └── test-dist.zip`                  |                    |
 
-## Getting Started
-### Environment
+# Getting Started
+## Environment
 The following tools are required:
  * Java JDK
  * Atlassian SDK
@@ -81,7 +79,7 @@ Default locale: de_DE, platform encoding: UTF-8
 OS name: "mac os x", version: "10.11.6", arch: "x86_64", family: "mac"
 ```
 
-### Projectfiles
+## Project Files
 Get the project files:
 
 `git clone https://github.com/WillertSoftwareTools/de.willert.crucible.git`
@@ -96,10 +94,10 @@ Tasks commonly used:
 Debugger:
  * Attach your remote debugger via socket to `localhost:5005`.
  
-## Contribute
+# Contribute
 Get familiar with the [*GitHub Flow*](https://guides.github.com/introduction/flow/).
 
-### Step-by-Step
+## Step-by-Step
 
 1. Fork the repository
 2. Create a new feature branch
