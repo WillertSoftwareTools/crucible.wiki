@@ -6,6 +6,8 @@ What does this template consist of?
 - page numbers
 - proper header, footer
 
+[Example PDF](pdf/example.pdf)
+
 [[images/report-generated-titlepage.png]]
 
 [[images/report-generated-toc.png]]
