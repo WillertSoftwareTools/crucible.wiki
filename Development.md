@@ -149,12 +149,12 @@ Get familiar with the [*GitHub Flow*](https://guides.github.com/introduction/flo
 
 1. Fork the repository
 2. Create a new feature branch
-1. Commit your changes on your feature branch.
-2. Checkout master: `git checkout master`
-3. Update master: `git pull`
-4. Switch back to your feature branch: `git checkout <featurebranch>`
-5. Rebase master on top of your feature branch: `git rebase master`
-6. Resolve any conflicts that arise (if any).
+3. Commit your changes on your feature branch.
+4. Checkout master: `git checkout master`
+5. Update master: `git pull`
+6. Switch back to your feature branch: `git checkout <featurebranch>`
+7. Rebase master on top of your feature branch: `git rebase master`
+8. Resolve any conflicts that arise (if any).
 
 If you to want your work into origin master:
 You do not have any access to origin except by pull requests.
