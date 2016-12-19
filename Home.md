@@ -1,4 +1,4 @@
-Welcome to the de.willert.crucible wiki!
+Welcome to the wiki!
 
 # Contents
 What does this template consist of? 

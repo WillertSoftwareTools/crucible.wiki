@@ -80,11 +80,11 @@ OS name: "mac os x", version: "10.11.6", arch: "x86_64", family: "mac"
 ```
 
 ## Project Files
-Get the project files:
+Get the project files
 
-`git clone https://github.com/WillertSoftwareTools/de.willert.crucible.git`
+`git clone git@github.com:WillertSoftwareTools/crucible.git`
 
-Open the project directory `de.willert.crucible` in your IDE. Import the parent POM to your IDE.
+Open the project directory `crucible` in your IDE. Import the parent POM to your IDE.
 All dependencies (incl. development instance of FeCru) are going to be downloaded.
 
 Tasks commonly used:
@@ -94,6 +94,54 @@ Tasks commonly used:
 Debugger:
  * Attach your remote debugger via socket to `localhost:5005`.
  
+## Setup git
+I prefer to use public key authentication for GitHub. If you have not set it up already here is a compact guide. 
+You might not need this if you have a single GitHub Account.
+The guide aims to provide different authentication methods for multiple GitHub accounts on the same device.:
+
+### Generate a new key
+
+`ssh-keygen -t rsa -C "example@example.com"`
+
+As location choose `~/.ssh/id_rsa_<githubuser>_github_<devicename>` (recommendation)
+
+### Add the key to your ssh-agent
+
+`ssh-add ~/.ssh/id_rsa_<githubuser>_github_<devicename>`
+
+### Add the key to your GitHub account
+
+[Help Page](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) (of course use the just generated key)
+
+
+### Configure the ssh
+
+`nano ~/.ssh/config`
+
+```
+Host <githubuser>.github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_rsa_<githubuser>_github_<devicename>
+    IdentitiesOnly yes
+```
+
+### Test your setup
+`ssh -T git@<githubuser>.github.com` This validates your key is associated with the should print
+`Hi <githubuser>! You've successfully authenticated, but GitHub does not provide shell access.`
+
+### Associate the project with your key
+To let git also use this url overwrite the origin url.
+```
+git remote set-url origin git@<githubuser>:WillertSoftwareTools/crucible
+```
+
+### Configure user details
+```
+git-config --local user.name <githubuser>
+git-config --local user.email <githubemail>
+```
+
 # Contribute
 Get familiar with the [*GitHub Flow*](https://guides.github.com/introduction/flow/).
 
